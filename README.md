@@ -88,7 +88,6 @@ I believe in consistent learning, practical implementation, and building a stron
 - Creating AI-related educational content on social media
 - Improving GitHub consistency and project quality
 
----
 
 ## 🌐 Social Presence
 I actively create and share **AI-related content** across social media platforms to document my learning and help others understand AI concepts.
@@ -104,3 +103,5 @@ I actively create and share **AI-related content** across social media platforms
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/sushil2005
+-portfolio:
+https://sushil-gaire-portfolio.vercel.app/
