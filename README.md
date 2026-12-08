@@ -104,4 +104,4 @@ I actively create and share **AI-related content** across social media platforms
 ## 📫 Connect With Me
 - GitHub: https://github.com/sushil2005
 -portfolio:
-https://sushil-gaire-portfolio.vercel.app/
+https://www.gairesushil.com.np/
